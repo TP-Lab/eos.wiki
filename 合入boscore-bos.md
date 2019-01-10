@@ -16,7 +16,7 @@
 ### git commit -m "merge" 
 ### git push origin bos-v1.0.3
 
-三、在 TP-Lab/eos 的bos-v1.0.3分支 分叉出 bos-kafkaplugin-v1.0.3，加入TP 的plugin
+## 三、在 TP-Lab/eos 的bos-v1.0.3分支 分叉出 bos-kafkaplugin-v1.0.3，加入TP 的plugin
 
 
 
