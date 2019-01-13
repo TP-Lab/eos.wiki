@@ -21,8 +21,8 @@
 + git push origin bos-kafkaplugin-v1.0.3
 + git branch --set-upstream-to=origin/bos-kafkaplugin-v1.0.3 bos-kafkaplugin-v1.0.3
 + rm -rf plugin/kafka_plugin
-+ 合入 TP-Lab/kafka_plugin 详见[https://github.com/TP-Lab/kafka_plugin](https://github.com/TP-Lab/kafka_plugin)
-+ git add.
++ 合入 TP-Lab/kafka_plugin， 详见[https://github.com/TP-Lab/kafka_plugin](https://github.com/TP-Lab/kafka_plugin)
++ git add .
 + git commit -m "合入 tp kafka_plugin"
 + git push origin bos-kafkaplugin-v1.0.3
 
